@@ -1,0 +1,11 @@
+# Never commit credential material or anything derived from it
+*.csv
+*.json
+*.tmp
+*.log
+reports/
+state/
+.env
+__pycache__/
+*.pyc
+.venv/
